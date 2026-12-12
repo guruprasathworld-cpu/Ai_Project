@@ -1,0 +1,6 @@
+# Personal expense records
+expenses.json
+
+# Python generated files
+__pycache__/
+*.py[cod]
